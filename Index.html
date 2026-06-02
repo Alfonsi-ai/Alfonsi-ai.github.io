@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Blog</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#222;
+      color:white;
+      padding:20px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff9800;
+    }
+
+    .hero{
+      height:60vh;
+      background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1400&q=80');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h2{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 25px;
+      background:#ff9800;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e68900;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:50px auto;
+    }
+
+    .articles{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+    }
+
+    .card-content p{
+      margin-bottom:15px;
+      color:#666;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Mon Blog</h1>
+
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="#">Articles</a>
+      <a href="#">À propos</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Jean Christophe Alfonsi</h2>
+      <p>Coiffeur visagiste au salon Définitiff à Bry-sur-Yvon, professeur de savate paraguayenne, maître de conférences à l'IBA ( Institut de Bronzage Agricole ) et diplômé en détection de psychofolles, je tiens a faire part de mon expérience personnelle m'ayant fait passer d'un statut social et familial relativement correct à celui d'indigent puis de nécessiteux. Tout est vrai, seul les noms ont été modifiés</p>
+      <a href="#" class="btn">Lire les articles</a>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 style="margin-bottom:30px;">Derniers articles</h2>
+
+    <div class="articles">
+
+      <div class="card">
+        <img src="cheveux.jpg" alt="cheveux" width="300">
+        <div class="card-content">
+          <h3>Coiffure et visage</h3>
+          <p>Les bases pour créer une incroyable harmonie entre votre visage et vos cheveux</p>
+          <a href="#" class="btn">Lire</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="savate.jpg" alt="savate" width="300">
+        <div class="card-content">
+          <h3>Savate paraguayenne</h3>
+          <p>Découvrez cet incroyable art martial</p>
+          <a href="#" class="btn">Lire</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="jc.jpg" alt="jc" width="300">
+        <div class="card-content">
+          <h3>Détection de psychofolles</h3>
+          <p>Apprenez comment les repérer après un simple entretien de 5mn</p>
+          <a href="#" class="btn">Lire</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Mon Blog - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
